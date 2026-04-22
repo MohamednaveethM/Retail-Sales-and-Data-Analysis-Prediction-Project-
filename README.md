@@ -1,0 +1,2 @@
+# Retail-Sales-and-Data-Analysis-Prediction-Project-
+ Report (5 pages, fully formatted): Section 1 — Introduction &amp; dataset overview table Section 2 — Full EDA with 5 charts (category sales, monthly trend, regional pie, promotion impact, heatmap) Section 3 — Predictive modelling with 2 ML models compared + feature importance + actual vs predicted plot Section 4 &amp; 5 — Key findings and recommendations
